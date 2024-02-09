@@ -1,7 +1,7 @@
 # Landing Page
 
 ## createLoadingScreen
-     Dependencies: Dom element id to build in, loading graphics url.
+    Dependencies: Dom element id to build in, loading graphics url.
      - Create dom element for graphics.
      - Create dom element for text.
 
