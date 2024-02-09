@@ -1,12 +1,12 @@
 # Landing Page
 
 ## createLoadingScreen
-    Dependencies: Dom element id to build in, loading graphics url.
+   Dependencies: Dom element id to build in, loading graphics url.
      - Create dom element for graphics.
      - Create dom element for text.
 
 ## getCategoryData
-     Dependencies: API url.
+  Dependencies: API url.
      - Send request to API url.
      - When Data is received, convert data to readable format.
      - Send data to receiveCategoryData
